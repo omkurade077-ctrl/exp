@@ -1,1 +1,2 @@
 commit developer of c
+welcome to git
